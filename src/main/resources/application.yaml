@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: JAVA_springMVC_REST_order_tracker
